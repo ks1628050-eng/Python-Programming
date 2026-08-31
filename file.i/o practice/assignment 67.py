@@ -1,0 +1,5 @@
+f = open("file.i/o practice/file.1.txt", "r")
+content = f.read()
+f.close()
+a = open("file.i/o practice/file.3.txt", "w")
+a.write(content)

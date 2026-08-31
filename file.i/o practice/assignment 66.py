@@ -1,0 +1,7 @@
+f = open("file.i/o practice/file.1.txt", "r")
+data = f.read()
+f.close()
+t = data.split()
+a =open("file.i/o practice/file.2.txt", "w")
+a.write(str(len(t)))
+a.close()

@@ -1,0 +1,15 @@
+str = "i am a good coder" 
+print(str.endswith("coder"))
+print(str.capitalize())
+str = str.capitalize()
+print(str)
+print(str.find("good"))
+print(str.replace("good", "best"))
+print(str.replace(" ", "_"))
+print(str*3)
+print(str.find("python"))
+print(str.index("good"))
+print(str.count("am"))
+print(str.count("a"))
+print(str.count("o"))
+
